@@ -1,7 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nchore: Add project setup with CLAUDE.md and updated .gitignore\n\n- Add CLAUDE.md with project documentation and Korean language preference\n- Update .gitignore with TypeScript, environment, and OS-specific files\n- Add initial Vite + React + TypeScript project structure with Tailwind CSS v4\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git push:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsx:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm test:*)",
+      "Bash(npx vitest:*)",
+      "Bash(npm run test:coverage:*)"
     ],
     "deny": [],
     "ask": []
